@@ -1,0 +1,19 @@
+{
+  "name": "uuyzbellaproductagent",
+  "version": "1.0.0",
+  "description": "Cross-platform intelligent product review analysis backend",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai",
+    "reviews",
+    "recommendation"
+  ],
+  "author": "",
+  "license": "MIT"
+}
